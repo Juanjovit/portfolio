@@ -52,6 +52,12 @@
       "Title": "Experiencia",
       "ExperienceData": [
         {
+          "date": "2025 - 2026",
+          "role": "Desarrollador Web Fullstack (Freelance)",
+          "company": "Zasai",
+          "description": "Desarrollé soluciones full-stack impulsadas por inteligencia artificial, incluyendo un agente conversacional multicanal (WhatsApp, Telegram y web) para la recolección de datos de influencers, integrando OCR basado en LLM para análisis de métricas desde imágenes. Trabajé con Hono, evolucionando desde prototipos con n8n hacia una arquitectura más modular y escalable. También desarrollé herramientas internas de generación de imágenes y video, integrando servicios como Google Cloud, OpenRouter y bases de datos."
+        },
+        {
           "date": "2023 - 2024",
           "role": "Desarrollador Web Fullstack",
           "company": "Talentech",
