@@ -1,8 +1,6 @@
 import React, { CSSProperties } from 'react'
 import profileImage from '../../images/profile-pic.png'
 import styles from './index.module.scss'
-import { CustomIconAButton } from '../custom-icon-a-button'
-import { Separator } from '../separator'
 import { ProfileCardTitle } from '../profile-card-title'
 import { ProfileCardButtonsList } from '../profile-card-buttons-list'
 import { ProfileCardDownloadButton } from '../profile-card-download-button'

@@ -1,13 +1,14 @@
 import styles from './index.module.scss'
-import { Separator } from '../separator'
-import { TitleH2 } from '../title-h2'
 import emailjs from 'emailjs-com'
 import { useRef, useState, useEffect } from 'react'
 import { useUpdateSiteStatus } from '../../utils/siteStatus'
 import { InputAlertMessage } from '../input-alert-message'
 import { CustomSendButton } from '../custom-send-button'
+import { useTranslation } from 'react-i18next'
 
 export const ContactForm: React.FC = () => {
+  const { t } = useTranslation()
+
   const form = useRef<HTMLFormElement>(null)
   const [isFormComplete, setIsFormComplete] = useState(false)
   const [isSent, setIsSent] = useState(false)
@@ -105,44 +106,56 @@ export const ContactForm: React.FC = () => {
     <>
       <form ref={form} onSubmit={sendEmail} className={styles.form}>
         <div className={styles.inputGroup}>
-          <label className={styles.label}>Name</label>
+          <label className={styles.label}>
+            {t('ContactMeSection.Form.Name')}
+          </label>
           <input
             className={styles.input}
             type="text"
             name="user_name"
-            placeholder="Your name here"
+            placeholder={t('ContactMeSection.Form.NamePlaceholder')}
             value={formValues.user_name}
             onChange={handleChange}
           />
           {fieldErrors.user_name && (
-            <InputAlertMessage text="Please add your name" />
+            <InputAlertMessage
+              text={t('ContactMeSection.Form.Validation.NameRequired')}
+            />
           )}
         </div>
         <div className={styles.inputGroup}>
-          <label className={styles.label}>Email</label>
+          <label className={styles.label}>
+            {t('ContactMeSection.Form.Email')}
+          </label>
           <input
             className={styles.input}
             type="email"
             name="user_email"
-            placeholder="Your email here"
+            placeholder={t('ContactMeSection.Form.EmailPlaceholder')}
             value={formValues.user_email}
             onChange={handleChange}
           />
           {fieldErrors.user_email && (
-            <InputAlertMessage text="Please add your email" />
+            <InputAlertMessage
+              text={t('ContactMeSection.Form.Validation.EmailRequired')}
+            />
           )}
         </div>
         <div className={styles.inputGroup}>
-          <label className={styles.label}>Message</label>
+          <label className={styles.label}>
+            {t('ContactMeSection.Form.Message')}
+          </label>
           <textarea
             className={`${styles.input} ${styles.textarea}`}
             name="message"
-            placeholder="Your message here"
+            placeholder={t('ContactMeSection.Form.MessagePlaceholder')}
             value={formValues.message}
             onChange={handleChange}
           />
           {fieldErrors.message && (
-            <InputAlertMessage text="Please add your message" />
+            <InputAlertMessage
+              text={t('ContactMeSection.Form.Validation.MessageRequired')}
+            />
           )}
         </div>
         <CustomSendButton
