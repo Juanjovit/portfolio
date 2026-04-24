@@ -172,5 +172,25 @@
         "githubUrl": "https://github.com/Juanjovit/single-page-g-music"
       }
     ]
+  },
+  "ContactMeSection": {
+    "Title": "Contact Me",
+    "SendMeAMessage": "Send Me a Message",
+    "Form": {
+      "Name": "Name",
+      "NamePlaceholder": "Your name here",
+      "Email": "Email",
+      "EmailPlaceholder": "Your email here",
+      "Message": "Message",
+      "MessagePlaceholder": "Your message here",
+      "Send": "Send",
+      "Sending": "Sending...",
+      "MessageSentSuccessfully": "MESSAGE SENT SUCCESSFULLY",
+      "Validation": {
+        "NameRequired": "Please add your name",
+        "EmailRequired": "Please add your email",
+        "MessageRequired": "Please add your message"
+      }
+    }
   }
 }
